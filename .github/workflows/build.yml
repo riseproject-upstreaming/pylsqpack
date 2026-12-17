@@ -28,10 +28,6 @@ jobs:
     strategy:
       matrix:
         include:
-          - os: macos-15
-            arch: arm64
-          - os: macos-15-intel
-            arch: x86_64
           - os: ubuntu-24.04-arm
             arch: aarch64
           # Docker on the Ubuntu 26.04 image denies 32-bit containers network
